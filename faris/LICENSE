@@ -1,0 +1,40 @@
+FARIS — Proprietary License
+Copyright (c) 2026 FARIS Project. All rights reserved.
+
+This license applies ONLY to the independently authored FARIS source code and
+assets contained in the `faris/` package and FARIS documentation under
+`docs/`. It does not apply to:
+
+  * Third-party libraries, frameworks, models or data, which remain under
+    their own licenses (see `THIRD_PARTY_NOTICES.md` at the repository root);
+  * The reference application tree in the development workspace from which
+    FARIS was prepared (`main.py`, `ui.py`, `gui/`, `core/`, `actions/`,
+    `providers/`, `memory/`, `dashboard/`, `plugins/`, `agents/`, `locales/`,
+    `models/`, `config/`, `readme.md`, `setup.py`, `requirements.txt`, and
+    the root `LICENSE`), which is the work of its respective author(s) and is
+    licensed separately under CC BY-NC 4.0. It is kept ONLY as non-shipped
+    reference material, is excluded from this repository, and is not part of
+    FARIS.
+
+Grant
+-----
+No license, express or implied, is granted to copy, modify, distribute,
+sublicense, publish, or sell this software or its source code, in whole or
+in part, except by separate written permission from the copyright holder.
+Possession of a copy does not transfer ownership.
+
+Third-party components
+----------------------
+FARIS links against or bundles third-party components (including Qt /
+PySide6 under the LGPL v3). Those components are governed solely by their
+own licenses. Nothing in this notice limits the rights those licenses grant
+you, including LGPL rights to obtain, modify and relink the covered
+libraries (see `docs/LGPL_COMPLIANCE.md`).
+
+No warranty
+-----------
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE
+USE OF THIS SOFTWARE.

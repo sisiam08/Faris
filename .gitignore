@@ -1,0 +1,82 @@
+# FARIS release repository.
+#
+# This development workspace also contains a separate, non-FARIS reference
+# tree. Only the independently authored FARIS implementation and the curated
+# documentation below are part of the repository. Everything else is local.
+/*
+!/.gitignore
+!/README-FARIS.md
+!/pyproject.toml
+!/requirements-faris.txt
+!/THIRD_PARTY_NOTICES.md
+!/faris/
+!/tests/
+!/docs/
+
+# Curated documentation only. All other docs stay local.
+/docs/*
+!/docs/UI_DESIGN.md
+!/docs/SYSTEM_DESIGN.md
+!/docs/TESTING.md
+!/docs/IMPLEMENTATION_ROADMAP.md
+!/docs/LGPL_COMPLIANCE.md
+!/docs/DATA_FLOW_AND_PRIVACY.md
+
+# Screenshots, recordings and generated visual assets stay local.
+/docs/screenshots/
+**/screenshots/
+**/recordings/
+*.mp4
+*.webm
+*.mov
+*.avi
+*.wav
+*.mp3
+
+# Secrets and local configuration.
+.env
+.env.*
+**/token*.json
+**/client_secret*.json
+*credentials*.json
+config/
+api_keys.json
+
+# Local data, logs and model files.
+*.db
+*.sqlite
+*.sqlite3
+*.log
+logs/
+downloads/
+backups/
+*.onnx
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Python build noise.
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments.
+.venv/
+venv/
+env/
+ENV/
+
+# Editors and operating systems.
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini

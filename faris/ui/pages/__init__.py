@@ -1,0 +1,1 @@
+"""FARIS workspace pages."""
